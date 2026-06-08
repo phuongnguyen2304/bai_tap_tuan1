@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+    <h2>Currency Converter</h2>
+    <form>
+        Amount:
+        <input type="number" id="amount">
+
+        From Currency:
+        <select id="fromCurrency">
+            <option value="VND">VND</option>
+            <option value="USD">USD</option>
+        </select>
+
+        To Currency:
+        <select id="toCurrency">
+            <option value="USD">USD</option>
+            <option value="VND">VND</option>
+        </select>
+
+        <input type="button" value="Convert" onclick="convertMoney()">
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function convertMoney() {
+            let amount = parseFloat(document.getElementById("amount").value);
+            let from = document.getElementById("fromCurrency").value;
+            let to = document.getElementById("toCurrency").value;
+
+            let result;
+
+            if (from === "VND" && to === "USD") {
+                result = amount / 23000;
+            }
+            else if (from === "USD" && to === "VND") {
+                result = amount * 23000;
+            }
+            else {
+                result = amount;
+            }
+
+            document.getElementById("result").innerHTML =
+                "Result: " + result;
+        }
+    </script>
+
+
+</body>
+</html>

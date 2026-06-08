@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Calculator</h1>
+<form>
+    <input type="number" id="num1">
+    <input type="number" id="num2">
+    <br><br>
+
+    <button type="button" onclick="addition()">Addition(+)</button>
+
+    <button type="button" onclick="subtraction()">
+        Subtraction(-)
+    </button>
+
+    <button type="button" onclick="multiplication()">
+        Multiplication(X)
+    </button>
+
+    <button type="button" onclick="division()">
+        Division(/)
+    </button>
+</form>
+
+<p id="result">Result:</p>
+
+<script>
+
+    function addition() {
+        let a = parseFloat(document.getElementById("num1").value);
+        let b = parseFloat(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML =
+            "Result Addition : " + (a + b);
+    }
+
+    function subtraction() {
+        let a = parseFloat(document.getElementById("num1").value);
+        let b = parseFloat(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML =
+            "Result Subtraction : " + (a - b);
+    }
+
+    function multiplication() {
+        let a = parseFloat(document.getElementById("num1").value);
+        let b = parseFloat(document.getElementById("num2").value);
+
+        document.getElementById("result").innerHTML =
+            "Result Multiplication : " + (a * b);
+    }
+
+    function division() {
+        let a = parseFloat(document.getElementById("num1").value);
+        let b = parseFloat(document.getElementById("num2").value);
+
+        if (b == 0) {
+            document.getElementById("result").innerHTML =
+                "Không thể chia cho 0";
+        } else {
+            document.getElementById("result").innerHTML =
+                "Result Division : " + (a / b);
+        }
+    }
+
+</script>
+</body>
+</html>

@@ -3,7 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
+    <style>
+        img{
+            width: 300px;
+            height: 120px;
+            display: block;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
 </head>
 <body>
+<img id="img1" src="https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" onclick="changeImage(1)">
+<img id="img2" src="https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" onclick="changeImage(2)">
+<img id="img3" src="https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" onclick="changeImage(3)">
+
+<script>
+    let images1 = [
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2",
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2",
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+
+
+    ];
+    let images2 = [
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2",
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2",
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+    ];
+
+    let images3 = [
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2",
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2",
+        "https://www.bing.com/th/id/OIP.9UAORs8OaApS2U7nphb0-QHaE8?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+    ];
+    let index1 = 0;
+    let index2 = 0;
+    let index3 = 0;
+
+    function changeImage(position){
+        if (position == 1){
+            index1 = (index1 + 1) % 3;
+            document.getElementById("img1").src = images1[index1];
+        }
+        if (position == 2){
+            index2 = (index2 + 1) % 3;
+            document.getElementById("img2").src = images2[index2];
+        }
+        if (position == 3){
+            index3 = (index3 + 1) % 3;
+            document.getElementById("img3").src = images3[index3];
+        }
+        checkWin();
+    }
+    function checkWin() {
+        if (index1 === 0 && index2 === 0 && index3 === 0) {
+            alert("Chúc mừng! Bạn đã ghép đúng bức tranh!");
+        }
+
+        if (index1 === 1 && index2 === 1 && index3 === 1) {
+            alert("Chúc mừng! Bạn đã ghép đúng bức tranh!");
+        }
+
+        if (index1 === 2 && index2 === 2 && index3 === 2) {
+            alert("Chúc mừng! Bạn đã ghép đúng bức tranh!");
+        }
+    }
+</script>
+
 </body>
 </html>

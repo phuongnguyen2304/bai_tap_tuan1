@@ -3,7 +3,73 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
+    <style>
+        button{
+            width:120px;
+            height:50px;
+            margin:10px;
+            font-size:20px;
+            background-color:lightgray;
+        }
+    </style>
 </head>
 <body>
+<button id="good" onclick="toggleGood()">GOOD</button>
+<button id="cheap" onclick="toggleCheap()">CHEAP</button>
+<button id="fast" onclick="toggleFast()">FAST</button>
+
+<script>
+    let good = false;
+    let cheap = false;
+    let fast = false;
+
+    function updateColor(){
+        document.getElementById("good").style.backgroundColor =
+            good ? "green" : "lightgray";
+
+
+        document.getElementById("cheap").style.backgroundColor =
+            cheap ? "blue" : "lightgray";
+
+        document.getElementById("fast").style.backgroundColor =
+            fast ? "red" : "lightgray";
+    }
+    function toggleGood() {
+        good = !good;
+
+        if (good){
+            if (cheap){
+                if (fast){
+                    fast = false;
+                }
+            }
+        }
+        updateColor();
+    }
+    function toggleCheap() {
+        cheap = !cheap;
+
+        if (cheap){
+            if (good){
+                if (fast){
+                    good = false;
+                }
+            }
+        }
+        updateColor();
+    }
+    function toggleFast(){
+        fast = !fast;
+
+        if (fast){
+            if (good){
+                if (cheap){
+                    cheap = false;
+                }
+            }
+        }
+        updateColor();
+    }
+</script>
 </body>
 </html>

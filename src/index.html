@@ -5,5 +5,24 @@
     <title>Title</title>
 </head>
 <body>
+<script>
+    let weight = parseFloat(prompt(" Nhập cân nặng (kg) : "));
+    let height = parseFloat(prompt("Nhập cân nặng (m) : "));
+    let bmi = weight / (height * height);
+
+    document.write("cân nặng : " + weight + "kg<br>");
+    document.write("Chiều cao : " + height + "m<br>");
+    document.write("BMI = " + bmi.toFixed(2) + "<br>");
+
+    if (bmi < 18.5){
+        document.write("Phân loại: Underweight");
+    }else if (bmi < 25.0){
+        document.write("Phân loại: Normal");
+    }else if (bmi < 30.0) {
+        document.write("Phân loại: Overweight");
+    }else {
+        document.write("Phân loại: Obese");
+    }
+</script>
 </body>
 </html>

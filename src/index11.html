@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let income = parseFloat(prompt("Nhập thu nhập:"));
+    let tax;
+
+    if (income <= 10000000) {
+        tax = income * 0.05;
+    } else if (income <= 30000000) {
+        tax = income * 0.10;
+    } else {
+        tax = income * 0.20;
+    }
+
+    alert("Thuế phải đóng = " + tax);
+</script>
+
+</body>
+</html>

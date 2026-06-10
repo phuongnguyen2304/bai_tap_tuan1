@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let money = parseFloat(prompt("Số tiền gửi ban đầu:"));
+    let month = parseInt(prompt("Số tháng gửi:"));
+    let rate = parseFloat(prompt("Lãi suất tháng (%):"));
+
+    let total = money * Math.pow((1 + rate / 100), month);
+
+    alert("Tổng tiền nhận được = " + total.toFixed(0));
+</script>
+</body>
+</html>

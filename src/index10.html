@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let kwh = parseInt(prompt("Nhập số điện:"));
+    let money;
+
+    if (kwh <= 50) {
+        money = kwh * 1500;
+    } else if (kwh <= 100) {
+        money = 50 * 1500 + (kwh - 50) * 2000;
+    } else {
+        money = 50 * 1500 + 50 * 2000 + (kwh - 100) * 2500;
+    }
+
+    alert("Tiền điện = " + money);
+</script>
+
+</body>
+</html>

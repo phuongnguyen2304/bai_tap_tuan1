@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let minute = parseInt(prompt("Nhập số phút gọi:"));
+    let money;
+
+    if (minute <= 50){
+        money = minute * 600;
+    }else if (minute <= 100){
+        money = 50 * 600 + (minute - 50) * 400;
+    }else {
+        money = 50 * 600 + 50 * 400 + (minute - 100) * 200;
+    }
+    alert("Cước điện thoại : " + money + "đồng");
+</script>
+
+</body>
+</html>

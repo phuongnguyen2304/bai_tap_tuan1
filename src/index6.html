@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let sales = parseFloat(prompt("Nhập doanh số bán hàng : "));
+    let commission;
+
+    if (sales < 10000000){
+        commission = sales * 0.05;
+    }else if (sales <= 50000000){
+        commission = sales * 0.10;
+    }else {
+        commission = sales * 0.15;
+    }
+
+    alert(" Hoa hồng nhận được : " + commission);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let test = parseFloat(prompt("Điểm kiểm tra: "));
+    let mid = parseFloat(prompt("Điểm giữa kỳ: "));
+    let final = parseFloat(prompt("Điểm cuối kỳ: "));
+
+    let avg = (test + mid * 2 + final * 3)/6;
+
+    if (avg >= 8){
+        alert("Học lực giỏi");
+    }else if (avg >= 6.5){
+        alert("Học lực khá");
+    }else if (avg >= 5){
+        alert("Học lực trung bình");
+    }else {
+        alert("Học lực yếu");
+    }
+</script>
+
+</body>
+</html>

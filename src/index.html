@@ -3,7 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <title>Title</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        td {
+            border: 1px solid black;
+            padding: 5px;
+            width: 11%;
+        }
+    </style>
 </head>
 <body>
+<div id="result"></div>
+<script>
+    let bang = "<table>";
+    for (let i = 1; i<= 9; i++){
+        bang += "<tr>";
+
+        for (let j = 2; j <= 9; j++){
+            bang += "<td>" + j + " x " + i + " = " + (j * i) + "</td>";
+        }
+        bang += "</tr>";
+    }
+    bang += "</table>";
+
+    document.getElementById("result").innerHTML = bang;
+</script>
 </body>
 </html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let a = 0;
+    let b = 1;
+    while (true){
+        let c = a + b;
+
+        if (c % 5 === 0){
+            document.write("Số Fibonacci đầu tiên chia hết cho 5 là: " + c);
+            break;
+        }
+        a = b;
+        b = c;
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let temperature = parseInt(prompt("Nhập nhiệt độ hiện tại: "));
+    while (temperature < 20 || temperature > 100){
+        if (temperature > 100){
+            alert("vui lòng giảm nhiệt độ");
+        }else {
+            alert("vui lòng tăng nhiệt độ");
+        }
+        temperature = parseInt(prompt("Nhập lại nhiệt độ: "));
+    }
+    alert("nhiệt độ phù hợp");
+</script>
+
+</body>
+</html>

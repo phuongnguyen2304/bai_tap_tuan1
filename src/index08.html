@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<body>
+<button onclick="play()">Chơi</button>
+<script>
+  function play() {
+
+    let max = parseInt(prompt("Nhập số lớn nhất muốn đoán:"));
+
+    let randomNumber = Math.floor(Math.random() * max) + 1;
+
+    let count = 1;
+
+    while (count <= 3) {
+
+      let guess = parseInt(prompt("Lần " + count + ": Nhập số dự đoán"));
+
+      if (guess === randomNumber) {
+        alert("Chúc mừng! Bạn đoán đúng.");
+        return;
+      }
+
+      if (guess > randomNumber) {
+        alert("Số bạn đoán lớn hơn.");
+      } else {
+        alert("Số bạn đoán nhỏ hơn.");
+      }
+
+      count++;
+    }
+
+    alert("Bạn đã hết lượt. Kết quả là: " + randomNumber);
+  }
+</script>
+
+</body>
+</html>

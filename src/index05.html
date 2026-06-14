@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let money = +prompt("Số tiền gửi ban đầu : ");
+    let month = +prompt("Số tháng gửi : ");
+    let rate = +prompt("Lãi suất tháng (%) : ");
+
+    let total = money;
+
+    for (let i = 1; i <= month; i++){
+        total = total + total * rate / 100;
+    }
+    document.write("Số tiền nhận được: " + total.toFixed(0));
+</script>
+</body>
+</html>

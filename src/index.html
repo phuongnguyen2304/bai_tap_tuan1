@@ -5,5 +5,31 @@
     <title>Title</title>
 </head>
 <body>
+<input type="text" id="english" placeholder="Nhập từ Tiếng Anh ">
+<button onclick="translateWord()">Dịch</button>
+<p id="result"></p>
+
+<script>
+    let english = ["hello", "book", "computer", "apple", "school"];
+    let vietnamese = ["xin chào", "quyển sách", "máy tính", "quả táo", "trường học"];
+
+    function translateWord() {
+        let word = document.getElementById("english").value;
+        let index = -1;
+
+        for (let i = 0; i < english.length; i++) {
+            if (word.toLowerCase() === english[i]) {
+                index = i;
+                break;
+            }
+        }
+        if (index !== -1){
+            document.getElementById("result").innerHTML = "Nghĩa Tiếng Việt: " + vietnamese[index];
+        }else {
+            document.getElementById("result").innerHTML = "Không tìm thấy";
+        }
+
+    }
+</script>
 </body>
 </html>

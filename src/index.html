@@ -5,5 +5,20 @@
     <title>Title</title>
 </head>
 <body>
+<textarea id="txt" cols="40" rows="10" onkeyup="fakeTyping()"></textarea>
+<script>
+    let message = "TÔI LÀ MỘT LẬP TRÌNH VIÊN";
+
+    function fakeTyping() {
+        let textArea = document.getElementById("txt");
+        let length = textArea.value.length;
+       let result = "";
+        for (let i = 0; i < length; i++){
+            result += message[i];
+            }
+        textArea.value = result;
+
+    }
+</script>
 </body>
 </html>

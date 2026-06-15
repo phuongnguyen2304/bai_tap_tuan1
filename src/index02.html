@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let arr = [3, 65, 97, 14, 23, 6, 7, 9, 31, 26];
+    let max = arr[0];
+    let index = 0;
+
+    for (let i = 1; i < arr.length; i++){
+        if (arr[i] > max){
+            max = arr[i];
+            index = i;
+        }
+    }
+    document.write("Max = " + max + "<br>");
+    document.write("Vị trí = " + index);
+</script>
+</body>
+</html>

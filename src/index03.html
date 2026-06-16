@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function compareNumbers(a, b){
+        if (a > b){
+            alert("Tham số thứ nhất lớn hơn tham số thứ hai");
+        }else {
+            return a + b;
+        }
+    }
+    let num1 = +prompt("Nhập số thứ nhất :");
+    let num2 = +prompt("Nhập số thứ hai :");
+    let result = compareNumbers(num1, num2);
+
+    if (result !== undefined) {
+        document.write("Tổng = " + result);
+    }
+</script>
+</body>
+</html>

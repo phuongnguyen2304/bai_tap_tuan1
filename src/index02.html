@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function areaCircle(radius) {
+        return Math.PI * radius * radius;
+    }
+    function circumferenceCircle(radius) {
+        return 2 * Math.PI * radius;
+    }
+    let r = +prompt("Nhập bán kính: ");
+    document.write("Diện tích : " + areaCircle(r) + "<br>");
+    document.write("Chu vi: " + circumferenceCircle(r));
+</script>
+</body>
+</html>

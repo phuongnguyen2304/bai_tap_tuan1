@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    function countCharacter(arr, character){
+        let count = 0;
+
+        for (let i = 0; i < arr.length; i++){
+            if (arr[i] === character){
+                count ++;
+            }
+        }
+        if (count > 0){
+            return count;
+        }
+        return -1;
+    }
+    let arr = ['a', 's', 'a', 'p', 'q', 's', 'q'];
+    let input = prompt("Nhập ký tự cần tìm: ");
+    document.write(countCharacter(arr, input));
+</script>
+</body>
+</html>

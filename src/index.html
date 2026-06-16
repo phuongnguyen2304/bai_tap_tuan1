@@ -5,5 +5,33 @@
     <title>Title</title>
 </head>
 <body>
+<script>
+    function footToMeter(foot) {
+        return 0.305 * foot;
+    }
+    function meterToFoot(meter) {
+        return 3.279 * meter;
+    }
+    document.write("<h3>Feet -> Meter</h3>");
+
+    for (let foot = 1; foot <= 10; foot++){
+        document.write(
+            foot + " feet = " +
+            footToMeter(foot).toFixed(3) +
+            " meters<br>"
+        );
+    }
+    document.write("<br>");
+    document.write("<h3>Meter -> Feet</h3>");
+
+    for (let meter = 20; meter <= 65; meter += 5){
+        document.write(
+            meter + " meters = " +
+            meterToFoot(meter).toFixed(3) +
+            " feet<br>"
+        );
+    }
+
+</script>
 </body>
 </html>

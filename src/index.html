@@ -2,8 +2,103 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Quản Lý Sản Phẩm</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 600px;
+        }
+        th, td{
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        button {
+            padding: 5px 10px;
+        }
+    </style>
 </head>
 <body>
+<h2>Quản Lý Sản Phẩm</h2>
+<input type="text" id="newProduct" placeholder="Nhập tên sản phẩm">
+<button onclick="addProduct()">Thêm</button>
+<br><br>
+
+<table>
+    <thead>
+    <tr>
+        <th>STT</th>
+        <th>Tên sản phẩm</th>
+        <th>Sửa</th>
+        <th>Xoá</th>
+    </tr>
+    </thead>
+    <tbody id="productList">
+
+    </tbody>
+</table>
+<script>
+    let products = [
+        "Iphone 11",
+        "Iphone 14 Pro Max",
+        "Samsung",
+        "Iphone 11 Pro Max",
+        "Iphone 15"
+    ];
+
+    displayProducts();
+
+    function displayProducts() {
+        let table = "";
+        for (let i = 0; i < products.length; i++){
+            table += `
+                <tr>
+                    <td>${i + 1}</td>
+                    <td>${products[i]}</td>
+
+                    <td>
+                        <button onclick="editProduct(${i})">
+                            Sửa
+                        </button>
+                    </td>
+
+                    <td>
+                        <button onclick="deleteProduct(${i})">
+                            Xóa
+                        </button>
+                    </td>
+                </tr>
+            `;
+
+        }
+        document.getElementById("productList").innerHTML = table;
+    }
+
+    function addProduct() {
+        let productName = document.getElementById("newProduct").value;
+
+        if (productName === ""){
+            alert("Vui lòng nhập tên sản phẩm: ");
+            return;
+        }
+        products.push(productName);
+        document.getElementById("newProduct").value = "";
+        displayProducts();
+    }
+    function editProduct(index) {
+        let newName = prompt("Nhập tên mới:", products[index]);
+        if (newName !== null && newName !== "") {
+            products[index] = newName;
+            displayProducts();
+        }
+    }
+    function deleteProduct(index) {
+        let confirmDelete = confirm("Bạn có muốn xoá không?");
+        if (confirmDelete) {
+            products.splice(index, 1);
+            displayProducts();
+        }
+    }
+</script>
 </body>
 </html>

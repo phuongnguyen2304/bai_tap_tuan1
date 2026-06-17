@@ -5,5 +5,23 @@
     <title>Title</title>
 </head>
 <body>
+<script>
+    function isPalindrome(str) {
+        if (str.length <= 1) {
+            return true;
+        }
+        if (str[0] !== str[str.length -1]){
+            return false;
+        }
+        return isPalindrome(str.slice(1, str.length -1));
+    }
+    let input = prompt("Nhập chuỗi: ");
+
+    if (isPalindrome(input)){
+        alert("Là chuỗi đối xứng");
+    }else {
+        alert("Không phải chuỗi đối xứng");
+    }
+</script>
 </body>
 </html>
